@@ -1,0 +1,318 @@
+/* ===== GENERAL STYLES ===== */
+/*body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #e3f2fd, #f9f9f9);
+  color: #333;
+  scroll-behavior: smooth;
+}
+*/
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  height: 100vh;
+  background: linear-gradient(-45deg, #ffecd2, #fcb69f, #a1c4fd, #c2e9fb);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  color: #333;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== HEADER ===== */
+/*header {
+  background: #0078d7;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+header h1 {
+  margin: 10px 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 5px 0 15px;
+  font-style: italic;
+}
+  /* ===== FOOTER ===== */
+/*footer {
+  background: #0078d7;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+*/
+/* 🌈 HEADER */
+header {
+  background: rgba(255, 255, 255, 0.518);
+  color: #2b2b2b;
+  text-align: center;
+  padding: 25px 20px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 1.5rem;
+  color: #333;
+}
+main h2 , main p , main ul, table , button{
+  font-size: 1.3rem;
+}
+/* 🌸 BODY CONTENT AREA */
+main {
+  padding-top: 180px; /* height of header + little gap */
+  padding-bottom: 90px; /* space for footer */
+  min-height: calc(100vh - 180px);
+  box-sizing: border-box;
+}
+
+/* 🌙 FOOTER */
+footer {
+  background: rgba(255, 255, 255, 0.518);
+  color: #2b2b2b;
+  text-align: center;
+  padding: 15px 10px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  z-index: 10;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: #0078d7;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  color: #005fa3;
+  text-decoration: underline;
+}
+/*
+button {
+  position: relative;
+  margin: 10px;
+  padding: 12px 25px;
+  background: #0078d7;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 0 8px rgba(0, 120, 215, 0.4);
+}
+button {
+  position: relative;
+  overflow: hidden;
+}
+
+button .ripple {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  transform: scale(0);
+  animation: rippleAnim 0.6s linear;
+}
+
+@keyframes rippleAnim {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+
+button:hover {
+  background: #0066b2;
+  box-shadow: 0 0 20px rgba(0, 120, 215, 0.8),
+              0 0 40px rgba(0, 120, 215, 0.6);
+  transform: scale(1.05);
+}
+*/
+/* 🌸 BUTTON BASE */
+button {
+  position: relative;
+  margin: 10px;
+  padding: 12px 28px;
+  background: rgba(255, 255, 255, 0.25); /* transparent white for glassy look */
+  color: #1a237e; /* deep blue text */
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+box-shadow: 0 8px 20px rgba(255, 111, 145, 0.3);
+  backdrop-filter: blur(6px); /* glass effect */
+  overflow: hidden;
+}
+
+/* 💧 RIPPLE EFFECT */
+button .ripple {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  transform: scale(0);
+  animation: rippleAnim 0.6s linear;
+}
+
+@keyframes rippleAnim {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* ✨ HOVER EFFECT */
+button:hover {
+  background: rgba(255, 255, 255, 0.45);
+  color: #0d47a1;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13, 71, 161, 0.3);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* 🌈 ACTIVE/CLICK EFFECT */
+button:active {
+  transform: scale(0.97);
+}
+
+button a {
+    color: rgb(65, 107, 205);
+    text-decoration: none;
+}
+nav {
+  margin-top: 10px;
+  text-align: left;
+}
+nav a {
+  color: rgb(65, 107, 205);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: background 0.3s;
+  -webkit-transition: background 0.3s;
+  -moz-transition: background 0.3s;
+  -ms-transition: background 0.3s;
+  -o-transition: background 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== CARD STYLE SECTIONS ===== */
+.card {
+  background: white;
+  width: 80%;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #0078d7;
+  margin-bottom: 10px;
+  border-left: 4px solid #0078d7;
+  padding-left: 8px;
+}
+
+/* ===== PROFILE IMAGE ===== */
+.profile-img {
+  display: block;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 10px auto;
+  border: 3px solid #0078d7;
+}
+
+/* ===== SKILLS ===== */
+.skills span {
+  background: #0078d7;
+  color: white;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 20px;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.skills span:hover {
+  transform: scale(1.1);
+}
+
+/* ===== TABLE STYLING ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+
+/* ===== ANIMATIONS ===== */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade.visible {
+  opacity: 1;
+  transform: translateY(0);
+  -webkit-transform: translateY(0);
+  -moz-transform: translateY(0);
+  -ms-transform: translateY(0);
+  -o-transform: translateY(0);
+}

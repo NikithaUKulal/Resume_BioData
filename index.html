@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikitha Profile page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body style="text-align: center;">
+    <header>
+    <h1>Hello Everyone !!</h1><br>
+    <h1>This is Nikitha :)</h1><br>
+    </header>
+    <main>
+    <h2>Welcome to my Webpage</h2>
+    <p>Below are the link for my Resume page as well as for my Bio data page</p>
+    <button><a href="resume.html">Resume</a></button>
+    <button><a href="biodata.html">Bio Data</a></button>
+    </main>
+    <footer>
+        <p>© 2025 Nikitha | <a href="mailto:kulalnikitha5@gmail.com">kulalnikitha5@gmail.com</a></p>
+    </footer>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+  const text = "Hello Everyone !!";
+  const header = document.querySelector("header h1");
+  header.textContent = "";
+  let index = 0;
+
+  function typeEffect() {
+    if (index < text.length) {
+      header.textContent += text.charAt(index);
+      index++;
+      setTimeout(typeEffect, 100); // typing speed
+    }
+  }
+
+  typeEffect();
+});
+</script>
+</body>
+</html>
